@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Use the demo quote form to choose a service and preview a detailing request.">
+  <meta name="theme-color" content="#171715">
+  <title>Contact and Quote Form | Westline Detail Studio</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand" aria-label="Westline Detail Studio home"><span class="brand-name">WESTLINE</span><span class="brand-caption">DETAIL STUDIO</span></a>
+    <nav aria-label="Main navigation" class="nav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav>
+    <a class="button header-cta" href="contact.html#quote">Request a quote</a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="page-intro"><div class="wrap"><h1>Request a quote</h1><p>Choose a service and tell us what you’d like cleaned, corrected, or protected.</p></div></section>
+<div class="section wrap contact-grid">
+<section class="form-panel" id="quote" aria-labelledby="quote-title">
+<h2 id="quote-title">Vehicle and contact details</h2>
+<p id="form-note">Demo form. Use sample information. Your request stays in your browser unless you download it.</p>
+<noscript><p>Enable JavaScript to preview and download a quote request.</p></noscript>
+<form id="quote-form" aria-describedby="form-note">
+  <div class="fields">
+    <div><label for="customer-name">Name <span>(required)</span></label><input id="customer-name" name="customer" type="text" maxlength="80" autocomplete="name" required></div>
+    <div><label for="email">Email <span>(required)</span></label><input id="email" name="email" type="email" maxlength="120" autocomplete="email" required></div>
+    <div><label for="vehicle">Year, make, and model <span>(required)</span></label><input id="vehicle" name="vehicle" type="text" placeholder="2021 Honda Accord" maxlength="100" required></div>
+    <div><label for="service">Service <span>(required)</span></label><select id="service" name="service" required><option value="">Select a service</option><option value="interior">Interior Detail</option><option value="exterior">Exterior Detail</option><option value="paint-correction">Paint Correction</option><option value="undecided">Help me choose</option></select></div>
+  </div>
+  <label for="notes">What needs attention? <span>(optional)</span></label>
+  <textarea id="notes" name="notes" rows="4" maxlength="600" placeholder="For example, there’s road salt on the mats."></textarea>
+  <button class="button" type="submit" id="preview-quote" disabled>Preview request</button>
+</form>
+<div id="quote-status" role="status"></div>
+<section id="quote-result" class="quote-result" hidden aria-labelledby="result-title">
+  <h3 id="result-title" tabindex="-1">Your demo request</h3>
+  <dl id="quote-summary"></dl>
+  <a id="download-request" class="button secondary" download="westline-quote-request.txt">Download request</a>
+</section>
+</section>
+<aside class="contact-aside" aria-labelledby="contact-details">
+<h2 id="contact-details">Contact information</h2>
+<p><strong>Westline Detail Studio</strong><br>Western suburbs of Chicago, Illinois</p>
+<p><strong>Sample email</strong><br>hello@westlinedetail.example</p>
+<p><strong>Sample phone</strong><br>(630) 555-0142</p>
+<p>This is a fictional business created for a web design course.</p>
+</aside>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-main">
+    <div><strong>Westline Detail Studio</strong><p>Western suburbs of Chicago, Illinois</p></div>
+    <nav aria-label="Footer navigation"><a href="contact.html">Contact</a><a href="project.html">Project Documentation</a></nav>
+  </div>
+  <p class="wrap disclaimer">CIS 151 class project. Westline Detail Studio is fictional. Prices and photos are illustrative. No bookings, payments, or messages are processed.</p>
+</footer>
+</body>
+</html>
